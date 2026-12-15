@@ -20,7 +20,7 @@
       --paper:  #ece5d4;
       --accent: #c2884a;
       --muted:  #6b6357;
-      --line:   rgba(236,229,212,0.18);
+      --line:   rgba(17,17,17,0.18);
       --font-display: 'Inter', 'Helvetica Neue', sans-serif;
       --font-mono: 'JetBrains Mono', ui-monospace, monospace;
     }
@@ -137,11 +137,11 @@
       letter-spacing: 0.18em;
       text-transform: uppercase;
       padding: 10px 18px;
-      border: 1px solid rgba(236,229,212,0.33);
+      border: 1px solid rgba(17,17,17,0.33);
       color: var(--paper);
       transition: background 0.2s;
     }
-    .btn-ghost-nav:hover { background: rgba(236,229,212,0.08); }
+    .btn-ghost-nav:hover { background: rgba(17,17,17,0.08); }
 
     /* ── HERO ── */
     .hero {
@@ -299,7 +299,7 @@
     .case-photo {
       aspect-ratio: 16 / 9;
       background:
-        repeating-linear-gradient(135deg, rgba(236,229,212,0.04) 0 14px, transparent 14px 28px),
+        repeating-linear-gradient(135deg, rgba(17,17,17,0.04) 0 14px, transparent 14px 28px),
         var(--ink);
       border: 1px solid var(--line);
       position: relative;
@@ -404,7 +404,7 @@
     .portrait {
       aspect-ratio: 4 / 5;
       background:
-        repeating-linear-gradient(135deg, rgba(236,229,212,0.04) 0 14px, transparent 14px 28px),
+        repeating-linear-gradient(135deg, rgba(17,17,17,0.04) 0 14px, transparent 14px 28px),
         var(--ink);
       border: 1px solid var(--line);
       position: relative;
@@ -480,12 +480,12 @@
       letter-spacing: 0.25em;
       text-transform: uppercase;
       padding: 20px 32px;
-      border: 1px solid rgba(236,229,212,0.33);
+      border: 1px solid rgba(17,17,17,0.33);
       color: var(--paper);
       transition: background 0.2s;
       display: inline-block;
     }
-    .btn-ghost:hover { background: rgba(236,229,212,0.08); }
+    .btn-ghost:hover { background: rgba(17,17,17,0.08); }
 
     /* ── FOOTER ── */
     footer {
@@ -521,7 +521,7 @@
       cursor: default;
     }
     .service-row:hover {
-      background: rgba(236,229,212,0.03);
+      background: rgba(17,17,17,0.03);
     }
 
     /* ── Scroll reveal ── */
@@ -567,8 +567,9 @@
       footer { grid-template-columns: 1fr; }
     }
   </style>
+<link rel="stylesheet" href="/brand.css?v=20261215">
 </head>
-<body>
+<body data-brand="dark" data-page="colossal_index">
 
   <!-- NAV -->
   <nav>
@@ -910,3 +911,4 @@
 
 </body>
 </html>
+

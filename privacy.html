@@ -21,7 +21,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
-    :root{--ink:#0b0b0d;--paper:#ece5d4;--accent:#c2884a;--line:rgba(236,229,212,.18);--panel:rgba(236,229,212,.035);--display:'Inter','Helvetica Neue',sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+    :root{--ink:#0b0b0d;--paper:#ece5d4;--accent:#c2884a;--line:rgba(17,17,17,.18);--panel:rgba(17,17,17,.035);--display:'Inter','Helvetica Neue',sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth}
     body{background:var(--ink);color:var(--paper);font-family:var(--display);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -34,8 +34,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .nav-links{display:flex;gap:34px;list-style:none;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
     .nav-links a{opacity:.72}
     .nav-links a:hover{opacity:1}
-    .btn-nav{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding:15px 22px;transition:.2s;border:1px solid rgba(236,229,212,.32)}
-    .btn-nav:hover{background:rgba(236,229,212,.08)}
+    .btn-nav{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding:15px 22px;transition:.2s;border:1px solid rgba(17,17,17,.32)}
+    .btn-nav:hover{background:rgba(17,17,17,.08)}
 
     header.doc-hero{padding:96px 80px 70px;border-bottom:1px solid var(--line)}
     header.doc-hero h1{font-size:clamp(46px,7vw,104px);line-height:.94;letter-spacing:-.05em;font-weight:800;margin:18px 0 26px}
@@ -57,7 +57,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .doc-section ul{list-style:none;margin:6px 0 16px}
     .doc-section li{position:relative;padding:8px 0 8px 20px;border-top:1px solid var(--line);font-size:14px;opacity:.76}
     .doc-section li::before{content:'';position:absolute;left:0;top:17px;width:7px;height:1px;background:var(--accent)}
-    .doc-section a{color:var(--accent);border-bottom:1px solid rgba(194,136,74,.4)}
+    .doc-section a{color:var(--accent);border-bottom:1px solid rgba(23,55,198,.4)}
     .doc-section a:hover{border-bottom-color:var(--accent)}
     .callout{border:1px solid var(--line);background:var(--panel);padding:26px 28px;margin:8px 0 18px}
     .callout p:last-child{margin-bottom:0}
@@ -81,8 +81,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
     @media(max-width:560px){footer{grid-template-columns:1fr}.doc-meta{gap:22px}}
   </style>
+<link rel="stylesheet" href="/brand.css?v=20261215">
 </head>
-<body>
+<body data-brand="dark" data-page="privacy">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W3CLLXT5"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -360,3 +361,4 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 </body>
 </html>
+
