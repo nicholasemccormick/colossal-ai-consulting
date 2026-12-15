@@ -1,0 +1,53 @@
+/* Shared Colossal visual system. Page logic and layout remain in each template. */
+:root{--brand-pink:#ff1681;--brand-yellow:#ffdf27;--brand-blue:#1737c6;--brand-cream:#fff6df;--brand-black:#111}
+body[data-brand]{--ink:#111;--ink2:#333;--paper:#fff6df;--paper-2:#fff6df;--bg:#fff6df;--bg2:#ffdf27;--white:#fff6df;--surface:#fff6df;--body:#222;--muted:#4c4944;--accent:#1737c6;--accent2:#1737c6;--accent-dark:#1737c6;--accent-soft:#e8ebff;--line:rgba(17,17,17,.24);--line2:rgba(17,17,17,.14);--line-soft:rgba(17,17,17,.14);--rule:rgba(17,17,17,.24);--panel:#fff6df;--shadow:5px 5px 0 #111;background:#fff6df;color:#111}
+/* Older dark templates use ink for surfaces and paper for text. */
+body[data-brand="dark"]{--ink:#fff6df;--ink2:#fff6df;--paper:#111}
+body[data-brand]::before,body[data-brand]::after{display:none}
+body[data-brand] nav,body[data-brand] .nav{background:#fff6df;color:#111;border-bottom:2px solid #111;backdrop-filter:none}
+body[data-brand] :is(.nav-logo,.wordmark,.wm,.brand,.logo){color:#111;font-weight:900;letter-spacing:-.04em}
+body[data-brand] :is(.eyebrow,.nav-tag,.nav-note,.crumb,.meta,.doc-meta,.trust,.trust-line,.social-proof,.section-label,.prog-labels,.progress-labels){opacity:1}
+body[data-brand] :is(.hero,.doc-hero){background:#ff1681;color:#111;border-bottom:2px solid #111}
+body[data-brand] .intro{background:#ff1681;color:#111;padding:32px 24px;margin-top:32px;border:2px solid #111;box-shadow:6px 6px 0 #111}
+body[data-brand] :is(h1,.intro-h1,.hero-h1){font-weight:900;text-transform:uppercase;letter-spacing:-.05em;overflow-wrap:break-word}
+body[data-brand] :is(h2,h3){font-weight:800}
+body[data-brand] :is(.hero,.intro,.doc-hero) :is(.accent,em,.iq,.hero-eyebrow,.eyebrow,.live-badge,.social-proof){color:#111}
+body[data-brand] :is(.intro-sub,.hero-sub,.lead,.lede,.standfirst){color:#111;opacity:1}
+body[data-brand] :is(.card,.service-card,.entry,.week,.build,.fit-col,.price-box,.panel,.score-box,.money-box,.preview,.callout,.note,.answer,.insight,.biz-callout,.personal-callout,.cred-item,.brief,.chatbox){background:#fff6df;color:#111;border:2px solid #111;border-radius:0;box-shadow:4px 4px 0 #111}
+body[data-brand] .entry:hover{background:#ffdf27;border-color:#111}
+body[data-brand] :is(.btn-primary,.btn-primary-dark,.hero-cta,.nav-cta,.cta,.btn.primary){background:#111;color:#fff6df;border:2px solid #111;border-radius:0;font-weight:700}
+body[data-brand] :is(.btn,.btn-primary,.btn-primary-dark,.hero-cta,.nav-cta,.cta):hover{background:#1737c6;color:#fff6df;border-color:#1737c6}
+body[data-brand] :is(.btn-nav,.btn-ghost,.btn-ghost-dark,.share-btn){color:#111;background:transparent;border:2px solid #111;border-radius:0}
+body[data-brand] :is(.btn-nav,.btn-ghost,.btn-ghost-dark,.share-btn):hover{background:#ffdf27;color:#111}
+body[data-brand] :is(.cta-box,.result-cta,.cta-section,.strip,.demo){background:#ffdf27;color:#111;border-color:#111}
+body[data-brand] .cta-box{padding:30px;border:2px solid #111;box-shadow:5px 5px 0 #111}
+body[data-brand] :is(.hero-card,.roi-section,.top){background:#1737c6;color:#fff6df;--ink:#111;--paper:#fff6df;--accent:#ffdf27;--muted:#fff6df}
+body[data-brand] .hero-card :is(p,.eyebrow,.accent){color:#fff6df}
+body[data-brand] :is(.meta-row,.meta-strip,.proof-strip){background:#fff6df;color:#111;border:2px solid #111}
+body[data-brand] :is(.meta-cell .lbl,.meta-cell .val,.opt-key,.opt-text){opacity:1}
+body[data-brand] :is(input,select,textarea,.field){background:#fff6df;color:#111;border-color:#111;accent-color:#1737c6}
+body[data-brand] :is(input,textarea)::placeholder{color:#59554d;opacity:1}
+body[data-brand] .option{color:#111;background:#fff6df;border:2px solid #111}
+body[data-brand] .option:hover,body[data-brand] .option.selected{background:#ffdf27;border-color:#111}
+body[data-brand] .option.correct{background:#def4df;border-color:#27643b}
+body[data-brand] .option.wrong{background:#ffe1df;border-color:#963c32}
+body[data-brand] :is(.progress-bar-track,.prog-track,.score-track,.bd-track){background:rgba(17,17,17,.2)}
+body[data-brand] :is(.progress-bar-fill,.prog-fill,.score-fill,.bd-fill){background:#1737c6}
+body[data-brand] .live-badge{border:1px solid #111;background:#ffdf27;color:#111}
+body[data-brand] :is(.intro,.hero,.doc-hero) p{opacity:1}
+body[data-brand] footer{background:#111;color:#fff6df;--paper:#fff6df;--ink:#111;--accent:#ffdf27;--muted:#fff6df;opacity:1;border-top:2px solid #111}
+body[data-brand] footer :is(p,a,.footer-col){color:#fff6df;opacity:1}
+body[data-brand] .sms-in{background:#ffdf27;color:#111}
+body[data-brand] .tab{color:#fff6df}
+body[data-brand] .tab.on{background:#ffdf27;color:#111}
+body[data-brand] .reveal{opacity:1;transform:none}
+body[data-brand] :is(a,button,input,select,textarea):focus-visible{outline:3px solid #1737c6;outline-offset:4px}
+body[data-brand] button:disabled{opacity:.45;cursor:not-allowed}
+body[data-brand][data-page="learn"] h1{background:#ff1681;padding:26px;border:2px solid #111;box-shadow:6px 6px 0 #111}
+body[data-brand][data-page="learn"] :is(p,li,.sources,.related h4,th){opacity:1}
+body[data-brand][data-page="assessment"] .hero{padding:60px 24px;margin-top:24px;border:2px solid #111}
+@media(max-width:600px){body[data-brand] .intro{padding:26px 18px}body[data-brand] nav{gap:12px}body[data-brand] .nav-tag{max-width:45%;text-align:right}body[data-brand] .nav-logo{font-size:18px}body[data-brand][data-page="learn"] h1{padding:20px;font-size:clamp(30px,8vw,48px)}body[data-brand] .hero-card{padding:24px}body[data-brand] .meta-cell{padding:12px 8px}body[data-brand] .doc-body table{display:block;overflow-x:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body[data-brand] *,body[data-brand] *::before,body[data-brand] *::after{animation:none!important;transition:none!important}}
+
+body[data-brand] .hero h1 span{color:#111}
+body[data-brand] .hero .lead{color:#111}

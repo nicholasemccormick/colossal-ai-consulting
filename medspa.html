@@ -116,7 +116,7 @@ section{padding:100px 80px;border-top:1px solid var(--line);}
 .pain-n{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--accent);font-weight:600;margin-top:3px;}
 .pain-head{font-weight:700;font-size:20px;letter-spacing:-0.02em;margin-bottom:8px;}
 .pain-body{font-size:15px;line-height:1.6;color:var(--ink2);}
-.pain-stat{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(194,136,74,0.3);padding:4px 10px;margin-top:10px;}
+.pain-stat{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(23,55,198,0.3);padding:4px 10px;margin-top:10px;}
 
 /* ── SERVICES ── */
 .service-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
@@ -139,7 +139,7 @@ section{padding:100px 80px;border-top:1px solid var(--line);}
 .roi-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;}
 .roi-calc{background:rgba(236,229,212,0.05);border:1px solid rgba(236,229,212,0.12);padding:36px;}
 .roi-row{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(236,229,212,0.08);}
-.roi-row:last-child{border-bottom:none;padding-top:20px;margin-top:8px;border-top:1px solid rgba(194,136,74,0.3);}
+.roi-row:last-child{border-bottom:none;padding-top:20px;margin-top:8px;border-top:1px solid rgba(23,55,198,0.3);}
 .roi-label{font-size:14px;opacity:0.7;}
 .roi-val{font-family:'JetBrains Mono',monospace;font-size:15px;color:var(--accent);font-weight:600;}
 .roi-total-val{font-size:32px;font-weight:900;letter-spacing:-0.03em;color:var(--accent);}
@@ -273,8 +273,9 @@ footer{padding:40px 80px;border-top:1px solid var(--line);background:var(--white
   footer{grid-template-columns:1fr;}
 }
 </style>
+<link rel="stylesheet" href="/brand.css?v=20261215">
 </head>
-<body>
+<body data-brand="light" data-page="medspa">
 <div class="rule" id="top-rule"></div>
 
 <!-- NAV -->
@@ -767,3 +768,4 @@ window.addEventListener('scroll', () => {
 </script>
 </body>
 </html>
+
